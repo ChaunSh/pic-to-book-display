@@ -1,0 +1,10 @@
+[package]
+name = "ptbook-core"
+version = "1.0.0"
+description = "Pure Rust core for PicToBookDisplay: paths, atomic files, .ptbook archives"
+edition = "2021"
+rust-version = "1.90"
+
+[dependencies]
+zip = { version = "2.6.1", default-features = false, features = ["deflate"] }
+uuid = { version = "1", features = ["v4"] }

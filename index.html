@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      The Content-Security-Policy is owned by src-tauri/tauri.conf.json so that
+      Tauri can inject its own hashes/nonces for the IPC bootstrap. Adding a
+      second policy here would be enforced in addition to it (an intersection),
+      and a meta policy without `connect-src ipc: http://ipc.localhost` silently
+      forces every command onto the JSON postMessage fallback.
+    -->
+    <title>PicToBookDisplay</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-portable/
+src-tauri/target/
+src-tauri/target-*/
+src-tauri/gen/
+
+# Local scratch and logs
+.trash/
+*.log
+*.bak
+*.bak-*
+
+# Screenshots captured from a real personal library (scans, data paths).
+# Only the deterministic mock-data harness shots are published.
+scripts/ui-shots/9[2-8]-*.png
+scripts/ui-shots/perf-real-*.png
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store

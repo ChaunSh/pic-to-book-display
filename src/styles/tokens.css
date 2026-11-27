@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Material 3 Expressive design tokens
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ---- Typeface ---------------------------------------------------------- */
+  --md-font-family:
+    "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial,
+    sans-serif;
+  --md-font-family-display:
+    "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial,
+    sans-serif;
+  --md-font-family-mono: "Cascadia Code", "Consolas", "SF Mono", ui-monospace, monospace;
+
+  /* ---- Type scale -------------------------------------------------------- */
+  --md-sys-typescale-display-large-size: 3.5rem;
+  --md-sys-typescale-display-large-line: 3.9rem;
+  --md-sys-typescale-display-large-weight: 600;
+  --md-sys-typescale-display-large-tracking: -0.02em;
+
+  --md-sys-typescale-headline-large-size: 2rem;
+  --md-sys-typescale-headline-large-line: 2.4rem;
+  --md-sys-typescale-headline-large-weight: 600;
+
+  --md-sys-typescale-headline-medium-size: 1.5rem;
+  --md-sys-typescale-headline-medium-line: 1.9rem;
+  --md-sys-typescale-headline-medium-weight: 600;
+
+  --md-sys-typescale-title-large-size: 1.25rem;
+  --md-sys-typescale-title-large-line: 1.6rem;
+  --md-sys-typescale-title-large-weight: 600;
+
+  --md-sys-typescale-title-medium-size: 1rem;
+  --md-sys-typescale-title-medium-line: 1.4rem;
+  --md-sys-typescale-title-medium-weight: 600;
+
+  --md-sys-typescale-body-large-size: 1rem;
+  --md-sys-typescale-body-large-line: 1.5rem;
+  --md-sys-typescale-body-large-weight: 400;
+
+  --md-sys-typescale-body-medium-size: 0.875rem;
+  --md-sys-typescale-body-medium-line: 1.3rem;
+  --md-sys-typescale-body-medium-weight: 400;
+
+  --md-sys-typescale-label-large-size: 0.875rem;
+  --md-sys-typescale-label-large-line: 1.15rem;
+  --md-sys-typescale-label-large-weight: 600;
+  --md-sys-typescale-label-large-tracking: 0.01em;
+
+  --md-sys-typescale-label-medium-size: 0.75rem;
+  --md-sys-typescale-label-medium-line: 1rem;
+  --md-sys-typescale-label-medium-weight: 600;
+  --md-sys-typescale-label-medium-tracking: 0.04em;
+
+  --md-sys-typescale-label-small-size: 0.6875rem;
+  --md-sys-typescale-label-small-line: 0.95rem;
+  --md-sys-typescale-label-small-weight: 600;
+
+  /* ---- Shape ------------------------------------------------------------- */
+  --md-sys-shape-corner-none: 0;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-large-increased: 20px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-extra-large-increased: 32px;
+  --md-sys-shape-corner-full: 999px;
+
+  /* ---- Spacing ----------------------------------------------------------- */
+  --md-space-1: 4px;
+  --md-space-2: 8px;
+  --md-space-3: 12px;
+  --md-space-4: 16px;
+  --md-space-5: 20px;
+  --md-space-6: 24px;
+  --md-space-8: 32px;
+  --md-space-10: 40px;
+  --md-space-12: 48px;
+  --md-space-16: 64px;
+
+  /* ---- Motion (expressive) ----------------------------------------------- */
+  --md-motion-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-motion-emphasized: cubic-bezier(0.3, 0, 0, 1);
+  --md-motion-expressive: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --md-motion-duration-short: 120ms;
+  --md-motion-duration-medium: 220ms;
+  --md-motion-duration-long: 380ms;
+  --md-motion-duration-expressive: 560ms;
+
+  /* ---- Component sizes --------------------------------------------------- */
+  --md-comp-button-height: 44px;
+  --md-comp-icon-button-size: 44px;
+  --md-comp-field-height: 48px;
+  --md-comp-top-bar-height: 68px;
+  --md-comp-rail-width: 268px;
+  --md-comp-panel-width: 336px;
+
+  /* ---- Book ------------------------------------------------------------- */
+  --book-paper: #fdfbf7;
+  --book-paper-edge: #ece6dc;
+  --book-spine-darkness: 0.16;
+  --book-shadow-color: rgba(20, 16, 30, 0.28);
+  --book-stage-bg: #e8e2d6;
+  --viewer-background: #f4efe6;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --book-paper: #efe9e1;
+  --book-paper-edge: #d8d1c6;
+  --book-shadow-color: rgba(0, 0, 0, 0.55);
+  --book-stage-bg: #1b1a1e;
+  --viewer-background: #17161a;
+}
